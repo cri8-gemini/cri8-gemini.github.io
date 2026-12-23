@@ -4001,6 +4001,10 @@ week,species,metric,value,prev
 2026-12-05,pork,cutout,0.68,0.68
 2026-12-05,pork,production,603000000,497800000
 2026-12-05,pork,slaughter,2760000,2281000
+2026-12-10,beef,export_korea,4540,
+2026-12-10,beef,export_total,12450,
+2026-12-10,pork,export_korea,4750,
+2026-12-10,pork,export_total,41850,
 2026-12-12,beef,cutout,9,2
 2026-12-12,beef,live_price,210.72,217.84
 2026-12-12,beef,production,497500000,499700000
@@ -4008,3 +4012,10 @@ week,species,metric,value,prev
 2026-12-12,pork,cutout,0.71,0.68
 2026-12-12,pork,production,596700000,600800000
 2026-12-12,pork,slaughter,2732000,2750000
+2026-12-19,beef,cutout,9,2
+2026-12-19,beef,live_price,210.28,210.72
+2026-12-19,beef,production,506000000,497500000
+2026-12-19,beef,slaughter,558000,550000
+2026-12-19,pork,cutout,0.68,0.71
+2026-12-19,pork,production,603400000,593600000
+2026-12-19,pork,slaughter,2757000,2718000
